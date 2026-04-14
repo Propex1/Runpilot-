@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="110" viewBox="0 0 330 110" role="img" aria-labelledby="tandoTitle">
+  <title id="tandoTitle">Tando</title>
+  <rect width="330" height="110" fill="none"/>
+  <text x="8" y="72" fill="#102333" font-family="Inter, Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.8">Tando</text>
+  <g transform="translate(264 55)" fill="none" stroke="#a5265f" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 -2 C -20 -28 -4 -45 13 -28 C 23 -18 20 -6 0 -2 Z"/>
+    <path d="M 2 0 C 28 -20 45 -4 28 13 C 18 23 6 20 2 0 Z"/>
+    <path d="M 0 2 C 20 28 4 45 -13 28 C -23 18 -20 6 0 2 Z"/>
+    <path d="M -2 0 C -28 20 -45 4 -28 -13 C -18 -23 -6 -20 -2 0 Z"/>
+  </g>
+</svg>

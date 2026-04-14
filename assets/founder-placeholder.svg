@@ -1,0 +1,8 @@
+﻿<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#E8EEF4"/>
+  <rect x="0" y="640" width="900" height="260" fill="#DCE5EE"/>
+  <circle cx="450" cy="312" r="170" fill="#C3D0DF"/>
+  <path d="M190 760C220 626 326 548 450 548C574 548 680 626 710 760" fill="#B1C2D4"/>
+  <rect x="80" y="790" width="740" height="54" rx="8" fill="#0F2F58"/>
+  <text x="450" y="825" fill="#FFFFFF" font-family="Inter, Arial" font-size="30" font-weight="600" text-anchor="middle">Add founder photo: assets/armel-wetchoko.jpg</text>
+</svg>
